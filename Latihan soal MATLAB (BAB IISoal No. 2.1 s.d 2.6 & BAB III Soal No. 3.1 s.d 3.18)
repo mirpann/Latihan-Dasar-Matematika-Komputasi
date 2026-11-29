@@ -290,3 +290,79 @@ double(P)
 abs(P)
 char(P)
 t = P(5:7)
+
+>> %Soal 3.3
+>> a = 'Heru Dibyo Laksono'
+a =
+Heru Dibyo Laksono
+>> b = 'Jurusan Teknik Elektro'
+b =
+Jurusan Teknik Elektro
+>> c = 'Fakultas Teknik'
+c =
+Fakultas Teknik
+>> d = 'Universitas Andalas'
+d =
+Universitas Andalas
+
+>> %Soal 3.4
+disp(a)
+Heru Dibyo Laksono
+>> %Soal 3.4
+disp(b)
+Jurusan Teknik Elektro
+>> %Soal 3.4
+disp(c)
+Fakultas Teknik
+>> %Soal 3.4
+disp(d)
+Universitas Andalas
+
+>> %Soal 3.5
+>> disp('Reri Afrianita')
+Reri Afrianita
+>> disp('Jurusan Teknik Lingkungan')
+Jurusan Teknik Lingkungan
+>> disp('Fakultas Teknik') 
+Fakultas Teknik
+>> disp('Universitas Andalas')
+Universitas Andalas
+
+>> %Soal 3.6
+>> No_Pendaftaran = 123450654321;
+>> disp(['No. Pendaftaran saya adalah ', num2str(No_Pendaftaran)])
+No. Pendaftaran saya adalah 123450654321
+
+>> %Soal 3.7
+No_nim = input('Masukkan No Nim Anda : ','s')
+Masukkan No Nim Anda : 95171040
+
+No_nim =
+
+    '95171040'
+
+>> %Soal 3.8
+>> x = 'Budi Sampurno';
+>> y = 'PT. Sampoerna Indonesia';
+>> fprintf('%s\n',x)
+Budi Sampurno
+>> fprintf('%s\n',y)
+PT. Sampoerna Indonesia
+
+>> %Soal 3.9
+p = {'Objek Wisata di Sumatera Barat';
+'Bukittingi dengan Objek Wisata Jam Gadang';
+'Solok dengan Objek Wisata Danau Singkarak';
+'Tanahdatar dengan Objek Wisata Istano Pagaruyung';
+'Sawahlunto dengan Objek Wisata Tambang Dalam'}
+
+p =
+
+  5×1 cell array
+
+    {'Objek Wisata di Sumatera Barat'                  }
+    {'Bukittingi dengan Objek Wisata Jam Gadang'       }
+    {'Solok dengan Objek Wisata Danau Singkarak'       }
+    {'Tanahdatar dengan Objek Wisata Istano Pagaruyung'}
+    {'Sawahlunto dengan Objek Wisata Tambang Dalam'    }
+
