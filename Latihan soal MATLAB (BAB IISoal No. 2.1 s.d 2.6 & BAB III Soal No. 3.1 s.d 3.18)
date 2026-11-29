@@ -53,3 +53,11 @@ F = 4×1 complex
      3.0000 + 5.0000i
      4.0000 + 0.0000i
 SOAL 2.2
+(Hasil jawaban saya lampirkan pada .pdf Google Classroom)
+SOAL 2.3
+>> %Soal Bab2.3-a
+abs(-50)
+
+ans =
+
+    50
