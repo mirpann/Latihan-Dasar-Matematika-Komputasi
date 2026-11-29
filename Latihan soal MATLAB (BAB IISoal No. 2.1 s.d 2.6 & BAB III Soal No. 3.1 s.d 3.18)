@@ -93,3 +93,90 @@ sqrt(49)
 ans =
 
      7
+
+===== SOAL 2.4 =====
+>> %Soal 2.4-a
+cosd(150)
+
+
+ans =
+
+   -0.8660
+>> %Soal 2.4-b
+sind(150)
+
+
+ans =
+
+    0.5000
+>> %Soal 2.4-c
+tand(150)
+
+
+ans =
+
+   -0.5774
+
+>> %Soal 2.4-d
+acosd(0.8660)
+
+
+ans =
+
+   30.0029
+>> %Soal 2.4-e
+asind(0.8660)
+
+
+ans =
+
+   59.9971
+>> %Soal 2.4-f
+atand(0.8660)
+
+
+ans =
+
+   40.8926
+>> %Soal 2.4-g
+cosh(deg2rad(150))
+
+
+ans =
+
+    6.8906
+>> %Soal 2.4-h
+sinh(deg2rad(150))
+
+
+ans =
+
+    6.8176
+>> %Soal 2.4-i
+tanh(deg2rad(150))
+
+
+ans =
+
+    0.9894
+>> %Soal 2.4-j
+csc(deg2rad(150))
+
+
+ans =
+
+    2.0000
+>> %Soal 2.4-k
+sec(deg2rad(150))
+
+
+ans =
+
+   -1.1547
+>> %Soal 2.4-l
+cotd(150)
+
+
+ans =
+
+   -1.7321
