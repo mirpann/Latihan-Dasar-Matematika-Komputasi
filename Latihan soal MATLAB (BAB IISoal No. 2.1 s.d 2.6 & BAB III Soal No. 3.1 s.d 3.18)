@@ -176,9 +176,54 @@ ans =
 >> %Soal 2.4-l
 cotd(150)
 
-===== SOAL 2.5 =====
-
 
 ans =
 
    -1.7321
+===== SOAL 2.5 =====
+>> x = [1.0000 4.0000 3.0000 2.0000 5.0000 6.0000]
+
+x = 1×6
+     1     4     3     2     5     6
+
+>> % a. Nilai maksimum
+maks = max(x)
+
+maks =
+
+     6
+
+>> % b. Nilai minimum
+mins = min(x)
+
+mins =
+
+     1
+
+>> % c. Nilai mean
+rata2 = mean(x)
+
+rata2 =
+
+    3.5000
+
+>> % d. Nilai median
+med = median(x)
+
+med =
+
+    3.5000
+
+>> % e. Nilai varian
+varians = var(x)
+
+varians =
+
+    3.5000
+
+>> % f. Nilai koefisien korelasi
+korelasi = corrcoef(x)
+
+korelasi =
+
+     1
