@@ -1,5 +1,5 @@
 LATIHAN SOAL BAB II (Soal No. 2.1 s.d 2.6)
-SOAL 2.1
+===== SOAL 2.1 =====
 >> %Soal Bab2.1-a
 A = [ 1 2 3; 4 5 6; 2 4 3]
 
@@ -52,12 +52,44 @@ F = 4×1 complex
      0.0000 + 2.0000i
      3.0000 + 5.0000i
      4.0000 + 0.0000i
-SOAL 2.2
+
+===== SOAL 2.2 =====
 (Hasil jawaban saya lampirkan pada .pdf Google Classroom)
-SOAL 2.3
+
+===== SOAL 2.3 =====
 >> %Soal Bab2.3-a
 abs(-50)
 
 ans =
 
     50
+>> %Soal Bab2.3-b
+exp(-2)
+
+ans =
+
+    0.1353
+>> %Soal Bab2.3-c
+exp(-2)
+
+ans =
+
+    0.1353
+>> %Soal Bab2.3-d
+log(125)
+
+ans =
+
+    4.8283
+>> %Soal Bab2.3-e
+log(2000)
+
+ans =
+
+    7.6009
+>> %Soal Bab2.3-f
+sqrt(49)
+
+ans =
+
+     7
