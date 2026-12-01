@@ -181,24 +181,24 @@ f_2 =
 
 >> % Soal 8.10 
 % 
-syms t x y  
+syms t x y %definisi variabel
 %
-x2 = 3;
-x1 = 1;
+x2 = 3; %Menentukan batas x atau SUM
+x1 = 1; %Menentukan batas x atau SUM
 % 
-x = 2*t - 1;
-y = t^2 + 2;
-t2 = (x2 + 1)/2;
-t1 = (x1 + 1)/2;
+x = 2*t - 1; %definisi persamaan
+y = t^2 + 2; %definisi persamaan
+t2 = (x2 + 1)/2; %batas x menjadi batas t
+t1 = (x1 + 1)/2; %batas x menjadi batas t
 % 
 % Integral y terhadap x
-dx = diff(x);
+dx = diff(x); %Menghitung turunan x terhadap t
 s1 = y * dx; 
-s2 = int(s1,t,t1,t2)
+s2 = int(s1,t,t1,t2) %Menghitung integral
 %
 % Integral y terhadap x 
 s3_1 = x * (y^2)*dx; 
-s3 = int(s3_1,t,t1,t2)
+s3 = int(s3_1,t,t1,t2) %Menghitung integral
  
 s2 =
 26/3
