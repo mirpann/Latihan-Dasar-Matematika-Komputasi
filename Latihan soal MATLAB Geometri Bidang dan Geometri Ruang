@@ -73,3 +73,33 @@ t = 1×100
      0     0.0635     0.1269     0.1904     0.2539     0.3173     0.3808     0.4443     0.5077     0.5712     0.6347     0.6981     0.7616	⋯
      Display all 100 columns
 
+>> % Soal 8.4
+>> %  x t = 15 cos t
+>> %
+>> t=-10.0000:0.001:10.000 %Definisi nilai parameter t
+t = 1×20001
+     -10.0000     -9.9990     -9.9980     -9.9970     -9.9960	⋯
+     Display all 20001 columns
+
+>> x=15*cos(t);
+>> y=10*sin(t);
+>> plot(x,y) %Untuk plot gambar kurva nya
+>> grid on
+>> ylabel ('Sumbu Y') %namain sumbu di arah Y
+>> xlabel ('Sumbu X') %namain sumbu di arah X
+>> title ('Kurva Parameter t "x(t)=15cos t"') %nama judul kurva
+
+>> % Soal 8.5
+>> (8.11)
+>> subplot(211) %untuk membagi berapa kolom grafik yg diperlukan
+>> t = linspace(-1.0000,1.0000,500) %Definisi nilai parameter t dan angka "500" untuk titik, secara visual semakin nilai nya besar terlihat halus dan kebalikannya
+>> x = sqrt(1 - t.^2);
+>> y = t; %y adalah nilai t
+>> plot(x,y); %Untuk plot gambar kurva nya
+>> grid on 
+>> ylabel('Sumbu Y') %namain sumbu di arah Y
+>> xlabel('Sumbu X') %namain sumbu di arah X
+>> title(' Kurva Parameter 8.11 ') %nama judul kurva
+t = 1×500
+     -1.0000     -0.9960     -0.9920     -0.9880     -0.9840     -0.9800     -0.9760	⋯
+     Display all 500 columns
