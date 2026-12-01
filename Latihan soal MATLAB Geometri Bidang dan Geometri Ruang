@@ -1,12 +1,50 @@
 === Latihan Soal Bab 8 ===
-% Soal 8.3
-t = linspace(0,2*pi,100) %Definisi nilai parameter t dari a sampai b
-x = cos(t); %Mendefinisikan persamaan parametrik x = f(t)
-y = sin(t); %Mendefinisikan persamaan parametrik y = g(t)
 
-plot(x,y) %Untuk plot gambar kurva nya
-title('Kurva x = f(t) dan y = g(t)') %judul plot
-xlabel('x') %nama-sumbu pada x
-ylabel('y') %nama-sumbu pada y
+
+>> % Soal 8.2
+% Membuat vektor u
+>> % Vektor u
+>> subplot (311)
+>> Po = [2 6]; % titik pangkal vektor
+>> u = [1 2]; % koordinat vektor
+>> quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor u')
 grid on
-axis equal %untuk axis
+
+% Membuat vektor v
+>> % Vektor v
+>> subplot (311)
+>> Po = [2 6]; % titik pangkal vektor
+>> u = [-2 2]; % koordinat vektor
+>> quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor u')
+grid on
+
+% Membuat vektor w
+>> % Vektor w = u + v
+subplot(313)
+w = u + v % hasil penjumlahan: [1 2] + [-2 2] = [-1 4]
+quiver(Po(1), Po(2), w(1), w(2), 0, 'r', 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor w')
+grid on
+
+w =
+
+    -1     4
+
+>> % Soal 8.3
+>> t = linspace(0,2*pi,100) %Definisi nilai parameter t dari a sampai b
+>> x = cos(t); %Mendefinisikan persamaan parametrik x = f(t)
+>> y = sin(t); %Mendefinisikan persamaan parametrik y = g(t)
+
+>> plot(x,y) %Untuk plot gambar kurva nya
+>> title('Kurva x = f(t) dan y = g(t)') %judul plot
+>> xlabel('x') %nama-sumbu pada x
+>> ylabel('y') %nama-sumbu pada y
+>> grid on
+>> axis equal %untuk axis
+
+t = 1×100
+     0     0.0635     0.1269     0.1904     0.2539     0.3173     0.3808     0.4443     0.5077     0.5712     0.6347     0.6981     0.7616	⋯
+     Display all 100 columns
+
