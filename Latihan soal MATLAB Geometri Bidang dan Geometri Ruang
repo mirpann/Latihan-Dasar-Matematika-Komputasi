@@ -128,3 +128,80 @@ t = 1×500
      -1.5708     -1.5645     -1.5582     -1.5519     -1.5456     -1.5393     -1.5330	⋯
      Display all 500 columns
 
+>> % Soal 8.9 
+% Definisi Variabel 
+syms t  
+x = 5 * cos(t);
+y = 4 * sin(t); 
+% 
+% Diferensial terhadap t 
+disp('Turunan x dan y terhadap t')
+f_x_1 = diff(x)
+f_y_1 = diff(y)
+%
+% dy/dx
+dy_dx = f_y_1/f_x_1
+pretty(f_y_1/f_x_1)
+%
+% Substitusi  t = pi/6
+f_x_1_a = subs(f_x_1,t,pi/6);
+f_y_1_a = subs(f_y_1,t,pi/6);
+f_1 = f_y_1_a/f_x_1_a
+%
+% dy2/d2x 
+f_x_y = diff(dy_dx);
+dy2_d2x = f_x_y/f_x_1
+%
+% Substitusi  t = pi/6
+f_2 = subs(dy2_d2x,t,pi/6)
+Turunan x dan y terhadap t
+ 
+f_x_1 = 
+-5*sin(t) 
+ 
+f_y_1 = 
+4*cos(t)
+ 
+ 
+dy_dx =
+ 
+-(4*cos(t))/(5*sin(t))
+  4 cos(t)
+- --------
+  5 sin(t)
+ 
+f_1 =
+ -(4*3^(1/2))/5
+ 
+dy2_d2x =
+ -((4*cos(t)^2)/(5*sin(t)^2) + 4/5)/(5*sin(t))
+  
+f_2 =
+ -32/25
+
+>> % Soal 8.10 
+% 
+syms t x y  
+%
+x2 = 3;
+x1 = 1;
+% 
+x = 2*t - 1;
+y = t^2 + 2;
+t2 = (x2 + 1)/2;
+t1 = (x1 + 1)/2;
+% 
+% Integral y terhadap x
+dx = diff(x);
+s1 = y * dx; 
+s2 = int(s1,t,t1,t2)
+%
+% Integral y terhadap x 
+s3_1 = x * (y^2)*dx; 
+s3 = int(s3_1,t,t1,t2)
+ 
+s2 =
+26/3
+  
+s3 =
+1304/15
