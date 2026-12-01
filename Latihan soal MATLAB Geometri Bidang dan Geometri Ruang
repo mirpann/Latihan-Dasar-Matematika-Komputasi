@@ -10,16 +10,14 @@
 >> quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
 title('Vektor u')
 grid on
-
 % Membuat vektor v
 >> % Vektor v
 >> subplot (311)
 >> Po = [2 6]; % titik pangkal vektor
->> u = [-2 2]; % koordinat vektor
->> quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
-title('Vektor u')
+>> v = [-2 2]; % koordinat vektor
+>> quiver(Po(1), Po(2), v(1), v(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor v')
 grid on
-
 % Membuat vektor w
 >> % Vektor w = u + v
 subplot(313)
