@@ -1,6 +1,5 @@
 === Latihan Soal Bab 8 ===
 
-
 >> % Soal 8.1
 % Membuat vektor u
 >> % Vektor u
@@ -29,6 +28,34 @@ grid on
 w =
 
     -1     4
+
+>> % Soal 8.2
+% Membuat vektor u
+% Vektor u
+subplot (311)
+Po = [2 6]; % titik pangkal vektor
+u = [-1 2]; % koordinat vektor
+quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor u')
+grid on
+>> % Membuat vektor v
+% Vektor v
+subplot (311)
+Po = [2 6]; % titik pangkal vektor
+v = [4 -2]; % koordinat vektor
+quiver(Po(1), Po(2), v(1), v(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor u')
+grid on
+>> % Membuat vektor w
+% Vektor w = u + v
+subplot(313)
+w = u + v % hasil penjumlahan: [-1 2] + [4 -2]
+quiver(Po(1), Po(2), w(1), w(2), 0, 'r', 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor w')
+grid on
+
+w = 1×2
+     3     0
 
 >> % Soal 8.3
 >> t = linspace(0,2*pi,100) %Definisi nilai parameter t dari a sampai b
