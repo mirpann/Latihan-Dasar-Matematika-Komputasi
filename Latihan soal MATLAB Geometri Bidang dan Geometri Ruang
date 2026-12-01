@@ -1,0 +1,12 @@
+=== Latihan Soal Bab 8 ===
+% Soal 8.3
+t = linspace(0,2*pi,100) %Definisi nilai parameter t dari a sampai b
+x = cos(t); %Mendefinisikan persamaan parametrik x = f(t)
+y = sin(t); %Mendefinisikan persamaan parametrik y = g(t)
+
+plot(x,y) %Untuk plot gambar kurva nya
+title('Kurva x = f(t) dan y = g(t)') %judul plot
+xlabel('x') %nama-sumbu pada x
+ylabel('y') %nama-sumbu pada y
+grid on
+axis equal %untuk axis
