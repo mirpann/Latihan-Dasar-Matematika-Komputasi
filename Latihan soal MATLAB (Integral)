@@ -1,1 +1,45 @@
-e
+>> % Soal 11.1
+>> syms x % Mendefinisikan x sebagai variabel simbolik
+f1 = int(-20*x / (1 + x^2)^2, x) % Menghitung integral tak tentu terhadap x, hasilnya 10/(x^2 + 1)
+ 
+f1 =
+10/(x^2 + 1)
+ 
+>> % Soal 11.2
+>> syms x z % Mendefinisikan x dan z sebagai variabel simbolik
+f2 = int(5*x / (1 + z^2), z) % Menghitung integral terhadap z (dengan x diperlakukan sebagai konstanta), hasilnya 5*x*atan(z)
+ 
+f2 =
+5*x*atan(z)
+ 
+>> % Soal 11.3
+>> syms x % Mendefinisikan x sebagai variabel simbolik
+f3 = int(2*x * log(1 + x), x, 0, 1) % Menghitung integral tentu dari x = 0 sampai 1 (log di MATLAB = ln), hasilnya 1/2
+ 
+f3 =
+1/2
+
+>> % Soal 11.4
+>> syms x t % Mendefinisikan x dan t sebagai variabel simbolik
+f4 = int(2*x, x, 1, cos(t)) % Menghitung integral tentu dari batas bawah 1 sampai batas atas cos(t), hasilnya cos(t)^2 - 1 (atau -sin(t)^2)
+ 
+f4 =
+-sin(t)^2
+ 
+>> % Soal 11.5
+>> syms x a b c s % Mendefinisikan variabel simbolik yang muncul pada elemen matriks
+f5 = int([a*x, b*x^2; c*x^3, s], x) % Menghitung integral setiap elemen matriks 2x2 terhadap x, menghasilkan [(a*x^2)/2, (b*x^3)/3; (c*x^4)/4, s*x]
+ 
+f5 =
+[(a*x^2)/2, (b*x^3)/3]
+[(c*x^4)/4,       s*x]
+
+
+
+
+
+
+
+
+
+
