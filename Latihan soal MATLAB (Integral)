@@ -1,3 +1,6 @@
+=== SOAL BAB XI. Integral === 
+Soal No. 11.1 s.d 11.13
+
 >> % Soal 11.1
 >> syms x % Mendefinisikan x sebagai variabel simbolik
 f1 = int(-20*x / (1 + x^2)^2, x) % Menghitung integral tak tentu terhadap x, hasilnya 10/(x^2 + 1)
@@ -33,6 +36,46 @@ f5 = int([a*x, b*x^2; c*x^3, s], x) % Menghitung integral setiap elemen matriks 
 f5 =
 [(a*x^2)/2, (b*x^3)/3]
 [(c*x^4)/4,       s*x]
+
+>> %Soal 11.6
+>> syms x % Mendefinisikan x sebagai variabel simbolik
+f6 = double(int(x * exp(-x^3 + 5), x, 0, 2)) % Menghitung integral tentu dari x = 0 sampai 2 dan mengonversinya ke numerik (sekitar 66,9816)
+
+f6 =
+   66.9816
+
+>> %Soal 11.7
+>> syms x % Mendefinisikan x sebagai variabel simbolik
+f7 = double(int(1 / (x^2 - 4*x - 10), x, 0, 5)) % Menghitung integral tentu dari x = 0 sampai 5 dan mengonversinya ke numerik (nilai realnya sekitar -0,4544)
+
+f7 =
+   -0.4544
+
+>> %Soal 11.8
+>> syms x y % Mendefinisikan x dan y sebagai variabel simbolik
+f8 = int(int(2*x + 3*y + 10, x, 1, 5), y, 0, 5) % Menghitung integral lipat 2 (dx dari 1 ke 5, lalu dy dari 0 ke 5), hasilnya 470
+ 
+f8 =
+ 470
+ 
+>> %Soal 11.9
+>> syms x y % Mendefinisikan x dan y sebagai variabel simbolik
+f9 = int(int(25*x^2 + 15*y, x, 1, 2), y, 0, 3) % Menghitung integral lipat 2 (dx dari 1 ke 2, lalu dy dari 0 ke 3), hasilnya 485/2 (atau 242,5)
+ 
+f9 =
+ 485/2
+ 
+>> %Soal 11.10
+>> f10 = integral2(@(x,y) exp(2*x + y), 0, 2, 0, 3, 'AbsTol', 0.0001, 'RelTol', 0.0001) % Menghitung integral lipat 2 secara numerik (x dari 0 ke 2, y dari 0 ke 3) dengan toleransi 0.0001, hasilnya sekitar 511,4747
+
+f10 =
+  511.4747
+
+>> %Soal 11.11
+>> f11 = integral2(@(x,y) x .* sin(y), 0, 7, 0, 10, 'AbsTol', 0.0001, 'RelTol', 0.0001) % Menghitung integral lipat 2 secara numerik (x dari 0 ke 7, y dari 0 ke 10) dengan toleransi 0.0001, hasilnya sekitar 45,0573
+
+f11 =
+   45.0573
 
 
 
